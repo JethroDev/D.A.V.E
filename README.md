@@ -2,6 +2,8 @@
 
 NOTE: The interface was build with Lovable, and the application was vibe-codes with ChatGPT.
 
+![alt text](https://github.com/JethroDev/D.A.V.E/blob/main/Screenshots/Overview.png?raw=true)
+
 
 **A self-hosted security intelligence dashboard for monitoring vulnerabilities, security advisories, exploits and emerging cyber threats.**
 
