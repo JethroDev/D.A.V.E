@@ -1,11 +1,11 @@
 # D.A.V.E. – Dynamic Aggregate of Vulnerabilities and Endoflife
 
-NOTE: The interface was build with Lovable, and the application was vibe-codes with ChatGPT.
+![IMPORTANT](https://img.shields.io/badge/IMPORTANT-red) The interface was build with Lovable (AI), and the application was vibe-codes with ChatGPT.
+
+**A self-hosted security intelligence dashboard for monitoring vulnerabilities, security advisories, exploits and emerging cyber threats.**
 
 ![alt text](https://github.com/JethroDev/D.A.V.E/blob/main/Screenshots/Overview.png?raw=true)
 
-
-**A self-hosted security intelligence dashboard for monitoring vulnerabilities, security advisories, exploits and emerging cyber threats.**
 
 D.A.V.E. (Dynamic Aggregate of Vulnerabilities and Endoflife) is a security intelligence platform designed to bring vulnerability information, security advisories and threat intelligence together in one central location.
 
