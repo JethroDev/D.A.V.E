@@ -1,0 +1,134 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sample: var(--sample);
+  --color-sample-foreground: var(--sample-foreground);
+  --color-signal: var(--signal);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-border: var(--sidebar-border);
+}
+
+:root {
+  --radius: 0.5rem;
+  --background: oklch(0.975 0.006 85);
+  --foreground: oklch(0.22 0.02 250);
+  --card: oklch(0.995 0.003 85);
+  --card-foreground: oklch(0.22 0.02 250);
+  --popover: oklch(0.995 0.003 85);
+  --popover-foreground: oklch(0.22 0.02 250);
+  --primary: oklch(0.42 0.09 195);
+  --primary-foreground: oklch(0.98 0.01 195);
+  --secondary: oklch(0.94 0.01 85);
+  --secondary-foreground: oklch(0.3 0.02 250);
+  --muted: oklch(0.945 0.008 85);
+  --muted-foreground: oklch(0.52 0.02 250);
+  --accent: oklch(0.93 0.03 195);
+  --accent-foreground: oklch(0.32 0.08 195);
+  --destructive: oklch(0.577 0.2 27);
+  --destructive-foreground: oklch(0.98 0 0);
+  --border: oklch(0.9 0.01 85);
+  --input: oklch(0.9 0.01 85);
+  --ring: oklch(0.42 0.09 195);
+  --sample: oklch(0.93 0.07 80);
+  --sample-foreground: oklch(0.42 0.1 65);
+  --signal: oklch(0.68 0.16 55);
+  --sidebar: oklch(0.21 0.02 240);
+  --sidebar-foreground: oklch(0.88 0.01 240);
+  --sidebar-accent: oklch(0.29 0.03 220);
+  --sidebar-border: oklch(0.3 0.02 240);
+}
+
+@layer base {
+  * { border-color: var(--color-border); }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+  }
+}
+
+
+/* Hacker-green dark theme. Light mode remains the original default palette. */
+.dark {
+  color-scheme: dark;
+  --background: #050805;
+  --foreground: #00FF00;
+  --card: #0a100a;
+  --card-foreground: #00FF00;
+  --popover: #0a100a;
+  --popover-foreground: #00FF00;
+  --primary: #00FF00;
+  --primary-foreground: #001500;
+  --secondary: #101b10;
+  --secondary-foreground: #00FF00;
+  --muted: #101810;
+  --muted-foreground: #8bff8b;
+  --accent: #102410;
+  --accent-foreground: #00FF00;
+  --destructive: #ff5757;
+  --destructive-foreground: #080808;
+  --border: #1b3b1b;
+  --input: #1b3b1b;
+  --ring: #00FF00;
+  --sample: #102410;
+  --sample-foreground: #00FF00;
+  --signal: #00FF00;
+  --sidebar: #020402;
+  --sidebar-foreground: #00FF00;
+  --sidebar-accent: #102410;
+  --sidebar-border: #1b3b1b;
+}
+
+.dark body {
+  background-color: #050805;
+  color: #00FF00;
+}
+.dark body :is(h1, h2, h3, h4, h5, h6, p, span, label, a, button, li, td, th, dt, dd, svg) {
+  color: #00FF00;
+}
+.dark body :is(input, textarea, select) {
+  background-color: #080d08;
+  color: #00FF00;
+  border-color: #1b3b1b;
+}
+.dark body :is(button, [role="button"]) {
+  border-color: #1b3b1b;
+}
+.dark body :is(.bg-white, .bg-card, .bg-popover, .bg-background) {
+  background-color: var(--background);
+}
+.dark body ::placeholder {
+  color: #8bff8b;
+  opacity: 0.8;
+}
