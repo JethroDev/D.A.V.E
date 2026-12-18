@@ -1,6 +1,6 @@
 # D.A.V.E. – Dynamic Aggregate of Vulnerabilities and Endoflife
 
-![IMPORTANT](https://img.shields.io/badge/IMPORTANT-red) The interface was build with Lovable (AI), and the application was vibe-codes with ChatGPT.
+![IMPORTANT](https://img.shields.io/badge/IMPORTANT-red) The interface was build with Lovable (AI), and the application was vibe-coded with ChatGPT.
 
 **A self-hosted security intelligence dashboard for monitoring vulnerabilities, security advisories, exploits and emerging cyber threats.**
 
